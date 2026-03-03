@@ -1,0 +1,45 @@
+<div>
+    <p class="lead" id="out"></p>
+</div>
+
+<script id="judgeme_template" type="text/x-handlebars-template">
+    {% raw %}
+    <div class="panel panel-default">
+        <div class="panel-heading"><strong>Оригінал (англійською)</strong></div>
+        <div class="panel-body">
+            <p class="source-text">{{english}}</p>
+        </div>
+    </div>
+
+    <div class="row translations-row">
+        <div class="col-md-6">
+            <div class="panel panel-default translation-panel" id="panel-system1">
+                <div class="panel-heading"><strong>Переклад А</strong></div>
+                <div class="panel-body">
+                    <p class="translation-text">{{left_translation}}</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="panel panel-default translation-panel" id="panel-system2">
+                <div class="panel-heading"><strong>Переклад Б</strong></div>
+                <div class="panel-body">
+                    <p class="translation-text">{{right_translation}}</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="judgment-buttons text-center mark-errors">
+        <strong>Який переклад кращий?</strong>
+        <div class="btn-group btn-group-lg judgment-btn-group" role="group">
+            <button type="button" class="btn btn-default judgment-btn" data-value="system1">Переклад А</button>
+            <button type="button" class="btn btn-default judgment-btn" data-value="tie">Однаково</button>
+            <button type="button" class="btn btn-default judgment-btn" data-value="system2">Переклад Б</button>
+        </div>
+        <div class="bad-data-wrapper">
+            <button type="button" class="btn btn-default btn-sm judgment-btn" data-value="bad_data">Не можу оцінити</button>
+        </div>
+    </div>
+    {% endraw %}
+</script>

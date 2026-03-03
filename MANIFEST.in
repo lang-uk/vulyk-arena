@@ -1,0 +1,5 @@
+recursive-include vulyk_arena/static *
+recursive-include vulyk_arena/templates *
+
+recursive-exclude * __pycache__
+recursive-exclude * *.py[co]

@@ -1,0 +1,78 @@
+p.lead {
+    text-align: left;
+    margin-top: 15px;
+}
+
+.source-text,
+.translation-text {
+    font-family: Georgia, "Palatino Linotype", "Book Antiqua", Palatino, serif;
+    font-size: 17px;
+    line-height: 1.6;
+    color: #222;
+}
+
+.translations-row {
+    margin-bottom: 20px;
+}
+
+.translation-panel .panel-body {
+    min-height: 100px;
+}
+
+.judgment-buttons {
+    margin: 20px 0;
+}
+
+.judgment-buttons strong {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.judgment-btn-group.btn-group > .btn + .btn {
+    margin-left: 0;
+    border-left: 1px solid #ccc;
+}
+
+.judgment-btn-group .btn {
+    min-width: 140px;
+}
+
+.bad-data-wrapper {
+    margin-top: 12px;
+}
+
+.bad-data-wrapper .btn {
+    color: #888;
+    border-color: #ccc;
+    font-style: italic;
+}
+
+.judgment-btn.active.btn-bad {
+    background-color: #d9534f;
+    border-color: #d43f3a;
+    color: #fff;
+}
+
+.judgment-btn.active.btn-system1 {
+    background-color: #337ab7;
+    border-color: #2e6da4;
+    color: #fff;
+}
+
+.judgment-btn.active.btn-tie {
+    background-color: #5cb85c;
+    border-color: #4cae4c;
+    color: #fff;
+}
+
+.judgment-btn.active.btn-system2 {
+    background-color: #337ab7;
+    border-color: #2e6da4;
+    color: #fff;
+}
+
+.translation-panel.panel-selected {
+    border-color: #337ab7;
+    border-width: 2px;
+}
